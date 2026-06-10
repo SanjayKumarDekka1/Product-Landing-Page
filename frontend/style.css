@@ -1,0 +1,82 @@
+body{
+    margin:0;
+    font-family: Arial;
+    background:#f4f4f4;
+}
+
+/* Header */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+    background:black;
+    color:white;
+}
+
+header button{
+    padding:10px 20px;
+    border:none;
+    background:orange;
+    cursor:pointer;
+}
+
+/* Hero Section */
+.hero{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:50px;
+}
+
+.hero img{
+    width:300px;
+}
+
+/* CTA Button */
+.cta{
+    padding:15px 30px;
+    background:blue;
+    color:white;
+    border:none;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.cta:hover{
+    background:darkblue;
+    transform:scale(1.05);
+}
+
+/* Features */
+.features{
+    text-align:center;
+    padding:50px;
+}
+
+.feature-box{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:rgb(222, 213, 213);
+    padding:20px;
+    width:200px;
+    border-radius:10px;
+}
+
+/* Pricing */
+.pricing{
+    text-align:center;
+    padding:50px;
+}
+
+.price-card{
+    background:rgb(143, 111, 111);
+    width:250px;
+    margin:auto;
+    padding:20px;
+    border-radius:10px;
+}
